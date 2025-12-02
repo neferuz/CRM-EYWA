@@ -29,14 +29,15 @@ __pycache__/
 *$py.class
 *.so
 .Python
-backend/.venv/
-backend/venv/
-backend/env/
+**/.venv/
+**/venv/
+**/env/
 backend/.env
 backend/.pytest_cache/
 *.egg-info/
 dist/
 build/
+AI/.venv/
 
 # IDE
 .vscode/
